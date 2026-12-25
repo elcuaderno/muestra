@@ -6,13 +6,11 @@ Every note here is invented. [Home](Home.md) is the place to start: it links to 
 
 ## Open it on Android
 
-Daftar reads a vault from GitHub, and it needs a GitHub account and an access token, also for a public repository like this one.
+Daftar 0.85.0 and later show these notes without a GitHub account. Install the app, open it, and choose **See a demo** on the first screen.
 
-1. On GitHub, open [the page for a new fine-grained token](https://github.com/settings/personal-access-tokens/new). Give it a name, keep **Public repositories** under Repository access, add no permission, and generate it.
-2. In Daftar, open **Settings › Vaults** and add a repository with the owner `elcuaderno`, the name `muestra` and the branch `main`.
-3. Choose **REST (token)** as the sync method, paste the token, and sync.
+If you already have a vault in Daftar, open **Settings › Vaults**, add a repository with the owner `elcuaderno`, the name `muestra` and the branch `main`, keep the REST sync method, and sync.
 
-This vault is read-only for you, so a task that you tick here cannot be saved to GitHub.
+This vault is read-only for you, so you cannot tick a task or change a note here. To remove it, open **Settings › Vaults**.
 
 ## Get a copy that you can change
 
